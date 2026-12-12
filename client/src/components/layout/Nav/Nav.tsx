@@ -24,7 +24,7 @@ export default function Nav() {
   }, [checkAuth]);
 
   return (
-    <nav className="sticky top-0 z-50 border-b-noir bg-raven backdrop-blur-md">
+    <nav className="sticky top-0 z-50 border-b border-noir bg-raven backdrop-blur-md">
       <div className="flex justify-between max-w-7xl my-0 mx-auto py-0 px-8 items-center h-16 text-white">
         <Link
           href="/"

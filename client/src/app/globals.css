@@ -38,6 +38,12 @@
   --background-image-chevron-down: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%238a8278' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
 }
 
+@layer components {
+  .table-th {
+    @apply px-4 py-[0.8rem] bg-king-kong  text-whiskey-and-wine font-mono text-[0.55rem] font-medium tracking-[0.12em] uppercase text-left;
+  }
+}
+
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;

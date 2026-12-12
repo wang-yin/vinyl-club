@@ -6,11 +6,22 @@ export default function UserDropdown({ user, setIsDropdownOpen }) {
   const router = useRouter();
   const { checkAuth } = useAuthStore();
 
-  const menuItems = [
+  const userMenuItems = [
     { label: "My Orders", action: () => setIsDropdownOpen(false) },
     { label: "Wishlist", action: () => setIsDropdownOpen(false) },
     { label: "Settings", action: () => setIsDropdownOpen(false) },
   ];
+
+  const handleAdminConsoleClick = () => {
+    setIsDropdownOpen(false);
+    router.push("/admin");
+  };
+
+  const adminMenuItems = [
+    { label: "Admin Console", action: handleAdminConsoleClick },
+  ];
+
+  const menuItems = user?.role === "ADMIN" ? adminMenuItems : userMenuItems;
 
   const handleLogout = async () => {
     try {
